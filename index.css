@@ -1,0 +1,60 @@
+ body {
+            background-image: url(assets/brain.jpg);
+        }
+        .flip-card {
+            perspective: 1000px;
+            cursor: pointer;
+            height: 150px;
+            /* 3D-positioned element */
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+            -webkit-transform: rotateY(180deg);
+            -moz-transform: rotateY(180deg);
+            -ms-transform: rotateY(180deg);
+            -o-transform: rotateY(180deg);
+}
+
+        .flip-card-front,
+        .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+        }
+
+        .flip-card-front {
+            background-color: #f8f9fa;
+            color: #000;
+        }
+
+        .flip-card-back {
+            /* background-color: #343a40; */
+            color: #000;
+            transform: rotateY(180deg);
+        }
+
+        .card-img-top {
+            max-height: 150px;
+            object-fit: cover;
+        }
+        #myPrograss{
+         transform-origin: center;
+         transform: translateX(-50%) scaleX(0);
+         transition: transform 0.3s ease;
+         -webkit-transition: transform 0.3s ease;
+         -moz-transition: transform 0.3s ease;
+         -ms-transition: transform 0.3s ease;
+         -o-transition: transform 0.3s ease;
+}
+       
+       
